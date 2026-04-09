@@ -7,7 +7,7 @@ http://www.mulesoft.org/schema/mule/ee/core http://www.mulesoft.org/schema/mule/
 http://www.mulesoft.org/schema/mule/db http://www.mulesoft.org/schema/mule/db/current/mule-db.xsd
 http://www.mulesoft.org/schema/mule/salesforce http://www.mulesoft.org/schema/mule/salesforce/current/mule-salesforce.xsd
 http://www.mulesoft.org/schema/mule/salesforce-composite http://www.mulesoft.org/schema/mule/salesforce-composite/current/mule-salesforce-composite.xsd">
-	<sub-flow name="SlaesOrderImplementationFlow" doc:id="de13cffd-baa4-4969-90f4-216868bb1f1c" >
+	<sub-flow name="SalesOrderImplementationFlow" doc:id="de13cffd-baa4-4969-90f4-216868bb1f1c" >
 		<logger level="INFO" doc:name="Start Logger" doc:id="2df4cc7d-712f-4fbe-a587-c3d37f5de0d9" message='"Sales Order Fulfillment flow started"' />
 		<ee:transform doc:name="sql query" doc:id="af73bb2d-41cf-4f2d-bb15-d97b8ad3229d" >
 			<ee:message >

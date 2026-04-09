@@ -1,4 +1,49 @@
 {
-    "minMuleVersion": "4.6.2",
-    "javaSpecificationVersions": ["17"]
+  "configs": [
+    "salesorderfulfilllmentMain.xml",
+    "globalConfiguration.xml",
+    "globalErrorHandler.xml",
+    "implementation/salesorderfulfillmenImplFlow.xml"
+  ],
+  "secureProperties": [],
+  "supportedJavaVersions": [],
+  "redeploymentEnabled": true,
+  "name": "com.ntn:ntn-sales-order-fulfillment-jde-sf-sync-app:1.1.0-rc4",
+  "minMuleVersion": "4.6.2",
+  "requiredProduct": "MULE_EE",
+  "classLoaderModelLoaderDescriptor": {
+    "id": "mule",
+    "attributes": {
+      "exportedPackages": [],
+      "exportedResources": [
+        "application-types.xml",
+        "dwl/compositeSfId.dwl",
+        "dwl/errorResponse.dwl",
+        "dwl/salesCompositeRequest.dwl",
+        "dwl/salesOrderDetails.dwl",
+        "dwl/salesOrderQuery.dwl",
+        "dwl/technicalError.dwl",
+        "globalConfiguration.xml",
+        "globalErrorHandler.xml",
+        "implementation/salesorderfulfillmenImplFlow.xml",
+        "log4j2.xml",
+        "properties/common.yaml",
+        "properties/dev-properties.yaml",
+        "properties/dev-secure-properties.yaml",
+        "properties/prod-properties.yaml",
+        "properties/prod-secure-properties.yaml",
+        "properties/test-properties.yaml",
+        "properties/uat-properties.yaml",
+        "properties/uat-secure-properties.yaml",
+        "queryScript/sqlScript-salesOrder-dev.dwl",
+        "queryScript/sqlScript-salesOrder-prod.dwl",
+        "queryScript/sqlScript-salesOrder-uat.dwl",
+        "salesorderfulfilllmentMain.xml"
+      ]
+    }
+  },
+  "bundleDescriptorLoader": {
+    "id": "mule",
+    "attributes": {}
+  }
 }
