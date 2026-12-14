@@ -8,8 +8,8 @@
   "secureProperties": [],
   "supportedJavaVersions": [],
   "redeploymentEnabled": true,
-  "name": "com.ntn:ntn-sales-order-fulfillment-jde-sf-sync-app:1.1.0-rc4",
-  "minMuleVersion": "4.6.2",
+  "name": "com.ntn:ntn-sales-order-fulfillment-jde-sf-sync-app:1.1.0-rc6",
+  "minMuleVersion": "4.9.0",
   "requiredProduct": "MULE_EE",
   "classLoaderModelLoaderDescriptor": {
     "id": "mule",
@@ -38,12 +38,42 @@
         "queryScript/sqlScript-salesOrder-dev.dwl",
         "queryScript/sqlScript-salesOrder-prod.dwl",
         "queryScript/sqlScript-salesOrder-uat.dwl",
-        "salesorderfulfilllmentMain.xml"
+        "salesorderfulfilllmentMain.xml",
+        "dw/util/Math.dwl",
+        "dw/test/internal/Utils.dwl",
+        "META-INF/dw-extensions.dwl",
+        "dw/System.dwl",
+        "dw/core/Binaries.dwl",
+        "dw/core/Types.dwl",
+        "dw/core/Numbers.dwl",
+        "dw/util/Diff.dwl",
+        "dw/test/Asserts.dwl",
+        "dw/core/URL.dwl",
+        "dw/util/Timer.dwl",
+        "ndjson/dataformat/NDJson.dwl",
+        "dw/core/Dates.dwl",
+        "dw/Crypto.dwl",
+        "dw/extension/DataFormat.dwl",
+        "dw/core/Periods.dwl",
+        "dw/core/Objects.dwl",
+        "dw/util/Coercions.dwl",
+        "dw/core/Arrays.dwl",
+        "dw/util/Tree.dwl",
+        "dw/core/Strings.dwl",
+        "MunitTools.dwl",
+        "dw/module/Multipart.dwl",
+        "dw/Runtime.dwl",
+        "dw/java/internal/Reflection.dwl",
+        "dw/Core.dwl",
+        "dw/util/Values.dwl"
       ]
     }
   },
   "bundleDescriptorLoader": {
     "id": "mule",
     "attributes": {}
-  }
+  },
+  "javaSpecificationVersions": [
+    "17"
+  ]
 }

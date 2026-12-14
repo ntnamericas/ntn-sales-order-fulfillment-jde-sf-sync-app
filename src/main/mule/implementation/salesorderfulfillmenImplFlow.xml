@@ -82,7 +82,7 @@ payload]]></ee:set-variable>
 			</ee:transform>
 			<salesforce:query doc:name="Query" doc:id="ce4d6b75-89f9-4d89-a8f0-d23b9bd6cb70" config-ref="Salesforce_Config" target="salesforceId">
 				<reconnect frequency="${max.frequency}" count="${max.retries}"/>
-					<salesforce:salesforce-query><![CDATA[#[vars.Id]]]></salesforce:salesforce-query>
+					<salesforce:salesforce-query ><![CDATA[#[vars.Id]]]></salesforce:salesforce-query>
 			</salesforce:query>
 			<ee:transform doc:name="Transform Message" doc:id="01ace8ef-73a4-4b05-b403-ac5eb948c2a8">
 				<ee:message>
